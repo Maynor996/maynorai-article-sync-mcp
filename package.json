@@ -1,0 +1,40 @@
+{
+  "name": "maynorai-article-sync-mcp",
+  "version": "0.1.0",
+  "description": "Stdio client for the MaynorAI article-sync remote MCP. Manages cloud drafts only; does not publish to social platforms.",
+  "mcpName": "io.github.Maynor996/article-sync",
+  "type": "module",
+  "bin": {
+    "maynorai-article-sync-mcp": "./bin/maynorai-article-sync-mcp"
+  },
+  "files": [
+    "bin",
+    "src",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node src/stdio.mjs",
+    "test": "node --test test/stdio.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Maynor996/maynorai-article-sync-mcp.git"
+  },
+  "homepage": "https://editor.maynor1024.live/api/reference",
+  "bugs": {
+    "url": "https://github.com/Maynor996/maynorai-article-sync-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "maynorai",
+    "article-sync"
+  ],
+  "author": "MaynorAI",
+  "license": "MIT"
+}

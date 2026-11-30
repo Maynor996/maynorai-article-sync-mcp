@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Maynor996/article-sync",
+  "title": "MaynorAI Article Sync",
+  "description": "Manage MaynorAI cloud article drafts with an API key. Does not publish to social platforms.",
+  "repository": {
+    "url": "https://github.com/Maynor996/maynorai-article-sync-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "websiteUrl": "https://editor.maynor1024.live/api/reference",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://editor.maynor1024.live/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token from https://editor.maynor1024.live/settings/apikeys (Authorization: Bearer sk_...)",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}
