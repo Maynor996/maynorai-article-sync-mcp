@@ -71,6 +71,14 @@ The same API key also works on:
 
 Website cookie sessions continue to work for those HTTP routes. MCP requires an API key.
 
+
+## Official MCP Registry
+
+Published as `io.github.Maynor996/article-sync` (version 0.1.0, remote Streamable HTTP):
+
+- https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.Maynor996/article-sync
+- Versions: https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Maynor996%2Farticle-sync/versions
+
 ## License
 
 MIT
